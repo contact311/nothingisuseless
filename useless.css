@@ -9,28 +9,44 @@
 }
 
 body {
-    font-family: 'Textbook', Arial, Helvetica, sans-serif;
-    font-size: 1.3em;
-    background: linear-gradient(
-        to left,
-        #4994d0,
-        #5f5f5f 50%,
-        #ffffff 75%,
-        #b1b1b1 75%
-        );
-    color: black;
+    font-family: 'Sequel', Arial, Helvetica, sans-serif;
+    font-size: 1.6em;
+    background: whitesmoke;
+    color: #0558a2;
 }
 
 h1, h2, h3, h4 {
-    font-family: 'Sequel', Arial, Helvetica, sans-serif;
+    font-family: 'Textbook', Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: #0558a2;
+    text-decoration: 1px underline wavy #0558a2; 
 }
 
 a:hover {
-    text-shadow: 2px 2px 5px #fc87c4;
+    color: #0558a2;
+    text-decoration: 1px overline wavy #0558a2; 
 }
 
-.navbar-brand {
-    font-size: 1.5em;
+.container {
+    margin: 2%;
+    max-width: 90%;
+}
+
+.navbar {
+    --bs-nav-link-color: #0558a2;
+    --bs-nav-link-hover-color: #0558a2;
+    --bs-navbar-active-color: #0558a2;
+}
+
+.navbar img {
+    width: 70%;
+    display: block;
+}
+
+.nav-link {
+    color: #0558a2;
 }
 
 .navhead {
@@ -38,14 +54,18 @@ a:hover {
     width: 50%;
 }
 
+.alert {
+    border-radius: 20px;
+}
+
 .cursor-glow {
     height: 50px;
     width: 50px;
     border-radius: 50%;
-    background: #e64699;
-    background: -moz-radial-gradient(circle, rgba(255, 109, 172, 0.8) 0%, rgba(238,174,202,0.2) 100%);
-    box-shadow: 0px 0px 20px rgba(238,174,202,1);
-    background: radial-gradient(circle, rgba(238,174,202,0.8) 0%, rgba(238,174,202,0.2) 100%);
+    background: #0558a2;
+    background: -moz-radial-gradient(circle, #0558a2 0%, rgba(238,174,202,0.2) 100%);
+    box-shadow: 0px 0px 20px #0559a26b;
+    background: radial-gradient(circle, #5297d465 0%, rgba(238,174,202,0.2) 100%);
     background-repeat: no-repeat;
     background-position: center;
     position: absolute;
@@ -54,13 +74,6 @@ a:hover {
 @media only screen and (max-width: 600px) {
     body {
         font-size: 1.4em;
-        background: linear-gradient(
-        to bottom,
-        #4994d0,
-        #757575 50%,
-        #ffffff 75%
-        );
-        background-repeat: no-repeat;
     }
     
     .navbar-brand {
@@ -74,7 +87,7 @@ a:hover {
     }
 
     .navhead {
-    width: 80%;
+    width: 100%;
 }
 
 }
