@@ -45,6 +45,10 @@ a:hover {
     display: block;
 }
 
+.navbar-toggler {
+    color: #0558a2;
+}
+
 .nav-link {
     color: #0558a2;
 }
@@ -79,15 +83,21 @@ a:hover {
     .navbar-brand {
         letter-spacing: 4.8ch;
         margin: auto;
-
     }
 
     .navbar-toggler {
         margin: auto;
     }
 
+    .navbar img {
+    width: 100%;
+    display: block;
+    }
+
     .navhead {
     width: 100%;
-}
+    }
+
+    
 
 }
